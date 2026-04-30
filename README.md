@@ -1,2 +1,16 @@
-# Smart-dustbin
-Smart Dustbin using Arduino: An automatic dustbin that opens its lid when a user is detected using an ultrasonic sensor. Controlled by Arduino and a servo motor, it reduces physical contact and improves hygiene. Ideal for smart homes and public places, demonstrating basic embedded systems and sensor interfacing.
+
+# Smart Dustbin (IoT Project)
+
+## Description
+This project automatically opens the dustbin lid using ultrasonic sensor.
+
+## Components Used
+- Arduino
+- Ultrasonic Sensor
+- Servo Motor
+
+## Working
+When a person comes near, the sensor detects distance and opens the lid.
+
+## Author
+Gokulnath R G 
